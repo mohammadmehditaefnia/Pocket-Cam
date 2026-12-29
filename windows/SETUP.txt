@@ -1,0 +1,36 @@
+PocketCam 2.0 for Windows 10 and 11 (64-bit)
+
+One-time setup
+1. Install Python 3.12 for Windows x86-64 with the Python launcher and Tcl/Tk.
+   https://www.python.org/downloads/release/python-31210/
+2. Install OBS Studio from https://obsproject.com/ with its virtual camera
+   component. Keep OBS closed. PocketCam uses the installed driver directly.
+3. Extract the entire Windows ZIP to a writable folder. Double-click
+   PocketCam.bat to create an isolated Python environment and install
+   dependencies. The first launch needs internet access. Leave the console open.
+
+Using Discord
+1. Connect the phone and PC to the same trusted Wi-Fi. The stream is
+   unencrypted. Keep your session link private.
+2. In PocketCam on your unlocked phone, choose the camera and quality.
+   Tap Start camera and allow camera access and notifications.
+3. In the Windows app, enter the whole phone link on one line, including the
+   ten characters after the slash. Click Connect camera. You can now lock
+   your phone. Leave PocketCam in Recents.
+4. In Discord, open User Settings > Voice & Video. Choose OBS Virtual Camera
+   for Camera. Keep your PC microphone selected. Turn on video in your call.
+5. When finished, tap Stop sharing on the phone or its notification.
+   Disconnecting on the PC alone leaves the phone camera running.
+
+Troubleshooting
+* A new link is generated each time the phone starts sharing.
+* Only one viewer can connect. Close browser previews and other receivers.
+* If Discord cannot find OBS Virtual Camera, completely quit and reopen
+  Discord after installing OBS, and check Windows camera access for desktop
+  apps. Do not start the virtual camera in OBS itself.
+* If locking interrupts video, allow unrestricted battery use for PocketCam
+  in Android app settings. Phone manufacturers may limit camera or Wi-Fi use.
+* If the link cannot connect, check for guest Wi-Fi isolation, a VPN, or a
+  firewall blocking outbound TCP port 8080. Do not forward the port.
+* For a manual launch with Python 3.12, install requirements.txt with pip
+  in a virtual environment and run python pocketcam.py.
